@@ -1,0 +1,6 @@
+- Events near me
+- Newly listed items for free/barter/etc that I am interested in
+- Newly listed items/services that people need that I might have
+- New directory listings
+- New People near me (if they say hi)
+- Community Alerts

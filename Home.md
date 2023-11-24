@@ -21,7 +21,7 @@ To deliver a Web Site, Android App, and iOS App that encourages the adoption, us
 - [Requirements](Requirements)
 - [Features](Features)
 - [Moderation](Moderation)
-- [Content Curation](ContentCuration)
+- [Content Curation](Content Curation)
 - [Adoption](Adoption)
 - [Execution](Execution)
 - [Branding](Branding)

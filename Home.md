@@ -31,7 +31,7 @@ To deliver a Web Site, Android App, and iOS App that encourages the adoption, us
 		- Operated By
 		- Incorporation
 		- Ethics/Values
-		- Inclusivity
+		- Impulsivity
 	- Verification and Accountability
 - Places of interest
 - Events

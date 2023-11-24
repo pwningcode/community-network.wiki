@@ -1,3 +1,1 @@
-# Contribution
-
-How to we work together and document our ideas and progress?
+> How to we work together and document our ideas and progress?

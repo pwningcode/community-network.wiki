@@ -1,6 +1,5 @@
-# Business Profile
 
-_Businesses_ include any legally formed organization: such as churches, charities, non-profits, for-profit, government entities, etc.
+> _Businesses_ include any legally formed organization: such as churches, charities, non-profits, for-profit, government entities, etc.
 
 ## Content
 

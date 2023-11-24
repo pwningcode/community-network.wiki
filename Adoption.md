@@ -1,6 +1,4 @@
-# Adoption
-
-How do we get members using the platform and invest in local community?
+> How do we get members using the platform and invest in local community?
 
 ## Advantage
 What advantages can we offer to get people more involved?

@@ -1,4 +1,4 @@
-# Technical Considerations
+
 
 ## Potential Technology Stack:
 - NextJS or NodeJs

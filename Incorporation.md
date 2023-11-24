@@ -1,3 +1,1 @@
-# Incorporation
-
-Do we need a non-profit?
+> Do we need a non-profit?

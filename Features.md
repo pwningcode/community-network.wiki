@@ -1,35 +1,37 @@
+**A brain dump of possible features**
+
 ## Core Features
 
 > The main, initial features of the platform.
 
-### [Public Use](PublicUse)
+### [Public Use](Public Use)
 The platform can be used without member registration.
 
-### [Member Registration and Login](RegistrationAndLogin)
+### [Member Registration and Login](Registration And Login)
 The ability for members to join the community and get started; enabling additional features.
 
-### [Location Based Content](LocationBasedContent)
+### [Location Based Content](Location Based Content)
 The ability for members to filter content based on their current location.
 
 ### [Search](Search)
 The ability for members to easily and reliably find what they are looking for.
 
-### [Member Profiles](MemberProfiles)
+### [Member Profiles](Member Profiles)
 Where individuals control their profiles, visibility, goods, services, content, and community involvement.
 
-### [Business Profiles](BusinessProfiles)
+### [Business Profiles](Business Profiles)
 Where businesses and organizations control their profiles, visibility, goods, services, content, and community involvement.
 
-### [Places of Interest](PlacesOfInterest)
+### [Places of Interest](Places Of Interest)
 Community driven locations and related content such as parks and local attractions. 
 
 ### [Government](Government)
 A breakdown of government from the federal level to the local level specific to the member's location; including related resources.
 
-### [Public Services](PublicServices)
+### [Public Services](Public Services)
 A quick reference to publicly provided resources such as law enforcement, fire departments, hospitals, food banks, shelters, etc.
 
-### [Educational Content](EducationalContent)
+### [Educational Content](Educational Content)
 Educational content that promotes building community, sufficiency, conservation, recycling, resiliency, camaraderie, skills, how-tos, training, first-aid, emergency preparedness, etc.
 
 
@@ -40,7 +42,7 @@ Educational content that promotes building community, sufficiency, conservation,
 ### [Map](Map)
 A Google Maps like experience that promotes supporting local business and community.
 
-### [Goods and Services](GoodsAndServices)
+### [Goods and Services](Goods And Services)
 A mechanism that helps members and businesses barter for goods and services. Including free goods and services.
 
 ### [Discussions](Discussions)
@@ -49,7 +51,7 @@ The ability for members to create and have discussions.
 ### [Stories](Stories)
 The ability for members to share their stories to garner empathy among the community.
 
-### [Questions and Answers](QNA)
+### [Questions and Answers](Questions and Answers)
 The ability for members to ask questions and receive reliable answers.
 
 ### [Polls](Polls)
@@ -71,7 +73,7 @@ The ability for members to receive notifications based on their interests.
 ### [Events](Events)
 A calendar (and list) of current and upcoming community events.
 
-### [Volunteer Opportunities](VolunteerOpportunities)
+### [Volunteer Opportunities](Volunteer Opportunities)
 Where members can go to volunteer.
 
 ### [Activities](Activities)
@@ -84,7 +86,7 @@ Where members can go to start local interest groups (sub-communities).
 
 > Features that support the trust and accountability of the platform and it's members.
 
-### [Business Verification](BusinessVerification)
+### [Business Verification](Business Verification)
 A process for members to claim their business assuming it is already in the system so they can effectively interact with their community.
 
 ### [Badges](Badges)
@@ -95,8 +97,8 @@ Awards to members and businesses that promote trust, accountability, knowledge, 
 
 > Features that ensure members have a good experience.
 
-### [New member onboarding](NewMemberOnboarding)
+### [New member onboarding](New Member Onboarding)
 Introducing new members to the platform and it's value.
 
-### [New feature onboarding](NewFeatureOnboarding)
+### [New feature onboarding](New Feature Onboarding)
 Introducing existing members to new features as they become available.

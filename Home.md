@@ -17,9 +17,9 @@ To deliver a Web Site, Android App, and iOS App that encourages the adoption, us
 
 # Discussion Topics
 
+- _**[Features](Features)**_
 - [Contribution](Contribution)
 - [Requirements](Requirements)
-- [Features](Features)
 - [Moderation](Moderation)
 - [Content Curation](ContentCuration)
 - [Adoption](Adoption)

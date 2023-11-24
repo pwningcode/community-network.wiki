@@ -17,7 +17,7 @@ To deliver a Web Site, Android App, and iOS App that encourages the adoption, us
 
 # Discussion Topics
 
-- [Contribution](Contribution.md)
+- [Contribution](Contribution)
 - [Requirements](Requirements.md)
 - [Features](Features.md)
 - [Moderation](Moderation.md)

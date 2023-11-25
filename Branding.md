@@ -1,1 +1,9 @@
-We need to decide on a name and imagery.
+Needed:
+
+- Name
+- Domain
+- Logo
+- Other Imagery
+- Social Media Accounts
+- Copy for Bios
+- Copy for Web site

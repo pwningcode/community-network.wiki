@@ -41,6 +41,10 @@ This can give you an idea of what this project might look like.
 - [Branding](Branding)
 - [Incorporation](Incorporation)
 - [Funding](Funding)
-- [Technical Considerations](TechnicalConsiderations)
+- [Campaigns](Campaigns)
+- [Advocacy](Advocacy)
+- [Recruitment](Recruitment)
+- [Local Community Building](LocalCommunityBuilding)
 - [Other Ideas](OtherIdeas)
+- [Technical Considerations](TechnicalConsiderations)
 

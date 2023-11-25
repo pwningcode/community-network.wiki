@@ -66,6 +66,9 @@ The ability for members to create surveys and see results.
 ### [Notifications](Notifications)
 The ability for members to receive notifications based on their interests.
 
+### [Scheduling](Scheduling)
+The ability for members to schedule services and/or needs with providers. For instance,  I need groceries bought and delivered; open the app; find a time slot; and whoever offers this service is scheduled.
+
 ## Activities and Interests
 
 > Features that promote getting involved and expanding your local community.

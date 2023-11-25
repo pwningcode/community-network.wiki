@@ -13,7 +13,7 @@ Currently, finding resources involves searching many web sites, subreddit's, fac
 
 # The goal of this project
 
-To deliver a Web Site, Android App, and iOS App that encourages the adoption, use, and expansion of local community while promoting the mission statement.
+To deliver a Web Site, Android App, and iOS App that encourages the adoption, use, and expansion of local community while promoting sufficiency, resiliency, and camaraderie in the community.
 
 ## Features Overview
 This can give you an idea of what this project might look like.

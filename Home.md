@@ -16,7 +16,7 @@ Currently, finding resources involves searching many web sites, subreddit's, fac
 To deliver a Web Site, Android App, and iOS App that encourages the adoption, use, and expansion of local community while promoting sufficiency, resiliency, and camaraderie in the community.
 
 ## Features Overview
-This can give you an idea of what this project might look like.
+A quick idea of what this project might look like.
 
 - Find and support local businesses (Google Maps like)
 - Directory of Public Services

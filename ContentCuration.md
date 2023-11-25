@@ -2,6 +2,8 @@
 
 Some resources will need to be curated.  Such as affordable medical services, food banks, shelters, local government, public services, etc.
 
+Also, local events, activities, clubs, sports, etc. might exist across several web sites or apps.  How can we get this information into the platform?
+
 We will probably need local people to curate this content.
 
 ## Finding Databases and/or APIs

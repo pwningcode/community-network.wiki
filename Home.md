@@ -15,6 +15,20 @@ Currently, finding resources involves searching many web sites, subreddit's, fac
 
 To deliver a Web Site, Android App, and iOS App that encourages the adoption, use, and expansion of local community while promoting the mission statement.
 
+## Features Overview
+This can give you an idea of what this project might look like.
+
+- Find and support local businesses (Google Maps like)
+- Directory of Public Services
+- Government Information (from Federal to Local)
+- Local Activities (clubs, sports, volunteer, etc)
+- Local Events
+- Barter and trade goods and services
+- Community Questions and Answers
+- Community Discussions
+- Community Polls, Surveys, Petitions
+- Educational Content
+
 # Discussion Topics
 
 - _**[Features](Features)**_

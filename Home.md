@@ -11,7 +11,7 @@ Supporting local community is more work than it should be.  It is difficult to f
 
 Currently, finding resources involves searching many web sites, subreddit's, face book groups, Next Door, etc.  These resources are often broken or out-of-date.  They tend to be static and are not usually community driven, are not very cohesive, and tend to emphasize paid promotions rather than sustainable community efforts.
 
-Awareness, participation, and leadership are probably our biggest opportunities to increase community involvement.
+Awareness and leadership are probably our biggest opportunities to increase community involvement.
 
 # The goal of this project
 

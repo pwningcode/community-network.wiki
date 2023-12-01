@@ -69,6 +69,9 @@ The ability for members to receive notifications based on their interests.
 ### [Scheduling](Scheduling)
 The ability for members to schedule services and/or needs with providers. For instance,  I need groceries bought and delivered; open the app; find a time slot; and whoever offers this service is scheduled.
 
+### [Art and Expression](Art)
+Features that allow artists to share and engage with art.
+
 ## Activities and Interests
 
 > Features that promote getting involved and expanding your local community.

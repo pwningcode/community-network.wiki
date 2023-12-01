@@ -30,6 +30,7 @@ A quick idea of what this project might look like.
 - Community Discussions
 - Community Polls, Surveys, Petitions
 - Educational Content
+- Art & Expression
 
 # Discussion Topics
 

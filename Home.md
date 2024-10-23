@@ -17,6 +17,8 @@ Awareness and leadership are probably our biggest opportunities to increase comm
 
 To deliver a Web Site, Android App, and iOS App that encourages the adoption, use, and expansion of local community while promoting sufficiency, resiliency, and camaraderie in the community.
 
+The app needs to be intuitive and engaging to drive adoption and become a staple in our everyday lives.
+
 ## Features Overview
 A quick idea of what this project might look like.
 
@@ -51,3 +53,16 @@ A quick idea of what this project might look like.
 - [Other Ideas](OtherIdeas)
 - [Technical Considerations](TechnicalConsiderations)
 
+# Other Platforms
+All of these features are offered by other platforms, but are not comprehensive or have the required focus.
+
+- Discourse
+- Next Door 
+- Google Maps
+- Citizen
+- Facebook Groups
+- Farm Fresh 24/7
+- Farmish
+- Buy Nothing
+- Action Network
+- etc
